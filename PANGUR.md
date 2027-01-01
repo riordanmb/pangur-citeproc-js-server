@@ -6,7 +6,7 @@ format citations. It is published because Pangur's users have a right to its sou
 under the licence. Zotero has no part in Pangur and does not endorse it.
 
 It starts from Zotero's commit `a2d88b8` (14 February 2026). Everything after that
-commit is Pangur's, made in 2026.
+commit is Pangur's, made since August 2026.
 
 ## What is changed
 
@@ -15,6 +15,10 @@ commit is Pangur's, made in 2026.
   [CSL styles repository](https://github.com/citation-style-language/styles) and kept
   in the server's HTTP cache. A journal's style that depends on another is followed to
   the style it depends on. The setting `remoteStylesBase` names another source.
+- **Only zotero.org styles are fetched, within limits** (`lib/styles.js`). A style is a
+  short name or its address on zotero.org. The server used to fetch any address it was
+  given. A fetch stops after 10 seconds or 2 MB, and the cache keeps the 200 styles used
+  most recently. `node test/styleFetching.js` checks this.
 - `styles-local/renamed-styles.json` is the styles repository's own list of renamed
   styles.
 - `csl-locales` is a newer commit of the CSL locales.
