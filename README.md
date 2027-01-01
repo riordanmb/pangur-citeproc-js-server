@@ -1,5 +1,9 @@
 # citeproc-js-server
 
+> This is a modified copy, as [Pangur](https://pangur.io) runs it. [PANGUR.md](PANGUR.md) says what
+> was changed, when and why. The original is
+> [zotero/citeproc-js-server](https://github.com/zotero/citeproc-js-server).
+
 citeproc-js-server is a Node-based server that generates citations and bibliographies using [citeproc.js](https://github.com/Juris-M/citeproc-js).
 
 For optimal performance, you should maintain separate directories with JSON styles/locales.

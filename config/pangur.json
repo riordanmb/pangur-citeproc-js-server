@@ -1,0 +1,10 @@
+{
+    "logLevel": "info",
+    "cslPath": "./styles-local",
+    "renamedStylesPath": "./styles-local/renamed-styles.json",
+    "cslDependentPath": "./styles-local/dependent",
+    "remoteStylesBase": "https://raw.githubusercontent.com/citation-style-language/styles/master/",
+    "engineCacheSize": 40,
+    "debug": false,
+    "userAgent": "Pangur Citation Server (https://github.com/riordanmb/pangur-citeproc-js-server)"
+}
